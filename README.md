@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌊 CoastalGuard
+# 🌊 CoastalGuard:  [Live Link](https://coastalguard-demo.onrender.com/)
 
 **Real-Time Coastal Hazard Reporting, AI Social Intelligence & Oceanographic Research Platform**
 
